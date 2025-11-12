@@ -1,12 +1,18 @@
 import React from 'react'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
+import JobListing from '../components/JobListing'
+import AppDownload from '../components/AppDownLoad'
+import Footer from '../components/Footer'
 
-const Home =() =>{
+const Home = () => {
     return (
         <div>
             <Navbar />
-            <Hero/>
+            <Hero />
+            <JobListing />
+            <AppDownload />
+            <Footer />
         </div>
     )
 }

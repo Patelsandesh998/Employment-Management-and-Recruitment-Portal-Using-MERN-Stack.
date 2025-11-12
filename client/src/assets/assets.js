@@ -34,8 +34,8 @@ import lock_icon from "./lock_icon.svg";
 import samsung_logo from "./samsung_logo.png";
 import adobe_logo from "./adobe_logo.png";
 import amazon_logo from "./amazon_logo.png";
-import cognizant_logo from "./cognizant_logo.png"; // ✅ fixed to match your actual file name
-import hpe_logo from "./hpe_logo.png"; // ✅ correct
+import cognizant_logo from "./cognizant_logo.png";
+import hpe_logo from "./hpe_logo.png";
 
 export const assets = {
   logo,
@@ -86,144 +86,318 @@ export const JobCategories = [
   "Management",
   "Marketing",
   "Cybersecurity",
+  "AI & Machine Learning",
+  "Cloud Computing",
+  "Blockchain",
 ];
 
 // ----------------- Job Locations -----------------
 export const JobLocations = [
   "Bangalore",
-  "Washington",
+  "Kathmandu",
   "Hyderabad",
   "Mumbai",
-  "California",
+  "Kalaiya",
   "Chennai",
-  "New York",
+  "Birgunj",
+  "London",
+  "Dubai",
+  "San Francisco",
 ];
 
 // ----------------- Manage Jobs Data -----------------
 export const manageJobsData = [
+  // 🧑‍💻 Programming
   {
     _id: 1,
+    company: "Microsoft",
+    logo: microsoft_logo,
     title: "Full Stack Developer",
-    date: 1729102298497,
+    category: "Programming",
     location: "Bangalore",
+    level: "Mid Level",
     applicants: 20,
+    date: 1729102298497,
+    description:
+      "Develop scalable web apps using React, Node.js, and Azure. Collaborate with teams to deliver high-performance solutions.",
   },
   {
     _id: 2,
-    title: "Data Scientist",
+    company: "Amazon",
+    logo: amazon_logo,
+    title: "Backend Developer",
+    category: "Programming",
+    location: "Hyderabad",
+    level: "Mid Level",
+    applicants: 14,
     date: 1729102298497,
-    location: "San Francisco",
-    applicants: 15,
+    description:
+      "Design RESTful APIs using Node.js and Express. Optimize performance and ensure secure integrations.",
   },
+
+  // 📊 Data Science
   {
     _id: 3,
-    title: "Marketing Manager",
+    company: "Google",
+    logo: company_icon,
+    title: "Data Scientist",
+    category: "Data Science",
+    location: "San Francisco",
+    level: "Senior Level",
+    applicants: 18,
     date: 1729102298497,
-    location: "London",
-    applicants: 2,
+    description:
+      "Analyze large datasets using Python, TensorFlow, and SQL. Build predictive models to support business insights.",
   },
   {
     _id: 4,
-    title: "UI/UX Designer",
-    date: 1729102298497,
-    location: "Dubai",
-    applicants: 25,
-  },
-];
-
-// ----------------- Jobs Applied -----------------
-export const jobsApplied = [
-  {
-    company: "Amazon",
-    title: "Full Stack Developer",
-    location: "Bangalore",
-    date: "22 Aug, 2024",
-    status: "Pending",
-    logo: company_icon,
-  },
-  {
     company: "Meta",
-    title: "Data Scientist",
-    location: "San Francisco",
-    date: "22 Aug, 2024",
-    status: "Rejected",
     logo: company_icon,
-  },
-  {
-    company: "Google",
-    title: "Marketing Manager",
+    title: "Machine Learning Analyst",
+    category: "Data Science",
     location: "London",
-    date: "25 Sep, 2024",
-    status: "Accepted",
-    logo: company_icon,
+    level: "Mid Level",
+    applicants: 12,
+    date: 1729102298497,
+    description:
+      "Perform data cleaning, feature engineering, and model deployment for social media analytics.",
   },
+
+  // 🎨 Designing
   {
-    company: "Qualcomm",
+    _id: 5,
+    company: "Adobe",
+    logo: adobe_logo,
     title: "UI/UX Designer",
+    category: "Designing",
     location: "Dubai",
-    date: "15 Oct, 2024",
-    status: "Pending",
-    logo: company_icon,
+    level: "Junior Level",
+    applicants: 25,
+    date: 1729102298497,
+    description:
+      "Design wireframes and prototypes for enterprise applications. Collaborate with engineers for implementation.",
   },
   {
-    company: "Microsoft",
-    title: "Full Stack Developer",
-    location: "Hyderabad",
-    date: "25 Sep, 2024",
-    status: "Accepted",
+    _id: 6,
+    company: "Accenture",
+    logo: accenture_logo,
+    title: "Graphic Designer",
+    category: "Designing",
+    location: "Kathmandu",
+    level: "Mid Level",
+    applicants: 11,
+    date: 1729102298497,
+    description:
+      "Create brand visuals and marketing assets using Photoshop and Illustrator. Maintain visual consistency across media.",
+  },
+
+  // 🌐 Networking
+  {
+    _id: 7,
+    company: "Cisco",
     logo: company_icon,
+    title: "Network Engineer",
+    category: "Networking",
+    location: "Chennai",
+    level: "Mid Level",
+    applicants: 10,
+    date: 1729102298497,
+    description:
+      "Install, configure, and monitor routers and switches. Ensure network security and uptime.",
+  },
+  {
+    _id: 8,
+    company: "Google",
+    logo: company_icon,
+    title: "Network Administrator",
+    category: "Networking",
+    location: "Mumbai",
+    level: "Junior Level",
+    applicants: 9,
+    date: 1729102298497,
+    description:
+      "Manage internal LAN/WAN systems and perform troubleshooting to ensure stable connectivity.",
+  },
+
+  // 👔 Management
+  {
+    _id: 9,
+    company: "Walmart",
+    logo: walmart_logo,
+    title: "Product Manager",
+    category: "Management",
+    location: "Dubai",
+    level: "Manager",
+    applicants: 12,
+    date: 1729102298497,
+    description:
+      "Define and lead product roadmaps, manage teams, and oversee cross-functional collaboration.",
+  },
+  {
+    _id: 10,
+    company: "Cognizant",
+    logo: cognizant_logo,
+    title: "Project Coordinator",
+    category: "Management",
+    location: "Bangalore",
+    level: "Mid Level",
+    applicants: 8,
+    date: 1729102298497,
+    description:
+      "Coordinate schedules, track deliverables, and manage communication between teams and clients.",
+  },
+
+  // 📈 Marketing
+  {
+    _id: 11,
+    company: "Google",
+    logo: company_icon,
+    title: "Marketing Manager",
+    category: "Marketing",
+    location: "London",
+    level: "Manager",
+    applicants: 15,
+    date: 1729102298497,
+    description:
+      "Develop global marketing campaigns to increase brand engagement and lead generation.",
+  },
+  {
+    _id: 12,
+    company: "Adobe",
+    logo: adobe_logo,
+    title: "Content Strategist",
+    category: "Marketing",
+    location: "Kathmandu",
+    level: "Junior Level",
+    applicants: 9,
+    date: 1729102298497,
+    description:
+      "Plan and manage social content strategy for brand growth. Optimize for SEO and audience reach.",
+  },
+
+  // 🔒 Cybersecurity
+  {
+    _id: 13,
+    company: "Cognizant",
+    logo: cognizant_logo,
+    title: "Cybersecurity Analyst",
+    category: "Cybersecurity",
+    location: "Mumbai",
+    level: "Mid Level",
+    applicants: 9,
+    date: 1729102298497,
+    description:
+      "Monitor networks for security breaches and implement defensive measures for protection.",
+  },
+  {
+    _id: 14,
+    company: "Accenture",
+    logo: accenture_logo,
+    title: "Security Engineer",
+    category: "Cybersecurity",
+    location: "Bangalore",
+    level: "Senior Level",
+    applicants: 6,
+    date: 1729102298497,
+    description:
+      "Design and deploy enterprise-grade security systems and perform regular audits.",
+  },
+
+  // 🤖 AI & Machine Learning
+  {
+    _id: 15,
+    company: "Microsoft",
+    logo: microsoft_logo,
+    title: "AI Research Engineer",
+    category: "AI & Machine Learning",
+    location: "Hyderabad",
+    level: "Senior Level",
+    applicants: 5,
+    date: 1729102298497,
+    description:
+      "Build advanced AI models for NLP and computer vision projects using PyTorch and Azure AI.",
+  },
+  {
+    _id: 16,
+    company: "Amazon",
+    logo: amazon_logo,
+    title: "Machine Learning Engineer",
+    category: "AI & Machine Learning",
+    location: "Bangalore",
+    level: "Senior Level",
+    applicants: 14,
+    date: 1729102298497,
+    description:
+      "Develop recommendation engines and deploy ML models on AWS SageMaker for automation.",
+  },
+
+  // ☁️ Cloud Computing
+  {
+    _id: 17,
+    company: "Samsung",
+    logo: samsung_logo,
+    title: "Cloud Architect",
+    category: "Cloud Computing",
+    location: "Mumbai",
+    level: "Senior Level",
+    applicants: 6,
+    date: 1729102298497,
+    description:
+      "Design cloud-native architectures on AWS and Azure. Ensure scalability and security compliance.",
+  },
+  {
+    _id: 18,
+    company: "HPE",
+    logo: hpe_logo,
+    title: "Cloud Engineer",
+    category: "Cloud Computing",
+    location: "Chennai",
+    level: "Mid Level",
+    applicants: 10,
+    date: 1729102298497,
+    description:
+      "Manage cloud resources, deploy virtual machines, and automate workflows using Terraform.",
+  },
+
+  // ⛓️ Blockchain
+  {
+    _id: 19,
+    company: "HPE",
+    logo: hpe_logo,
+    title: "Blockchain Developer",
+    category: "Blockchain",
+    location: "Dubai",
+    level: "Senior Level",
+    applicants: 4,
+    date: 1729102298497,
+    description:
+      "Develop smart contracts and decentralized applications using Solidity and Ethereum.",
+  },
+  {
+    _id: 20,
+    company: "Accenture",
+    logo: accenture_logo,
+    title: "Web3 Engineer",
+    category: "Blockchain",
+    location: "Kathmandu",
+    level: "Mid Level",
+    applicants: 7,
+    date: 1729102298497,
+    description:
+      "Work on blockchain integration with existing cloud systems and NFT-based identity solutions.",
   },
 ];
 
 // ----------------- Applications Data -----------------
 export const viewApplicationsPageData = [
-  {
-    _id: 1,
-    name: "Richard Sanford",
-    jobTitle: "Full Stack Developer",
-    location: "Bangalore",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 2,
-    name: "Enrique Murphy",
-    jobTitle: "Data Scientist",
-    location: "San Francisco",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 3,
-    name: "Alison Powell",
-    jobTitle: "Marketing Manager",
-    location: "London",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 4,
-    name: "Richard Sanford",
-    jobTitle: "UI/UX Designer",
-    location: "Dubai",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 5,
-    name: "Enrique Murphy",
-    jobTitle: "Full Stack Developer",
-    location: "Hyderabad",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 6,
-    name: "Alison Powell",
-    jobTitle: "Data Scientist",
-    location: "New Delhi",
-    imgSrc: profile_img,
-  },
-  {
-    _id: 7,
-    name: "Richard Sanford",
-    jobTitle: "Marketing Manager",
-    location: "Chennai",
-    imgSrc: profile_img,
-  },
+  { _id: 1, name: "Richard Sanford", jobTitle: "Full Stack Developer", location: "Bangalore", imgSrc: profile_img },
+  { _id: 2, name: "Enrique Murphy", jobTitle: "Data Scientist", location: "San Francisco", imgSrc: profile_img },
+  { _id: 3, name: "Alison Powell", jobTitle: "Marketing Manager", location: "London", imgSrc: profile_img },
+  { _id: 4, name: "Noah Carter", jobTitle: "UI/UX Designer", location: "Dubai", imgSrc: profile_img },
+  { _id: 5, name: "Emma Davis", jobTitle: "Cloud Architect", location: "Mumbai", imgSrc: profile_img },
+  { _id: 6, name: "Oliver Brown", jobTitle: "Frontend Developer", location: "Kathmandu", imgSrc: profile_img },
+  { _id: 7, name: "Sophia Wilson", jobTitle: "AI Engineer", location: "Hyderabad", imgSrc: profile_img },
+  { _id: 8, name: "Liam Johnson", jobTitle: "Graphic Designer", location: "Birgunj", imgSrc: profile_img },
+  { _id: 9, name: "Mason Clark", jobTitle: "Network Engineer", location: "Chennai", imgSrc: profile_img },
+  { _id: 10, name: "Ella Anderson", jobTitle: "DevOps Engineer", location: "Kalaiya", imgSrc: profile_img },
 ];

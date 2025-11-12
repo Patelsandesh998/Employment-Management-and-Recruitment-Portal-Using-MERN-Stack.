@@ -1,17 +1,31 @@
-import React from 'react';
+import React, { useContext, useRef } from 'react';
 import { assets } from '../assets/assets';
+import { AppContext } from '../context/AppContext';
 
 const Hero = () => {
+  const { setSearchFilter, setIsSearched } = useContext(AppContext);
+  const titleRef = useRef(null);
+  const locationRef = useRef(null);
+
+  const onSearch = () => {
+    setSearchFilter({
+      title: titleRef.current.value,
+      location: locationRef.current.value
+    });
+    setIsSearched(true);
+    console.log({
+      title: titleRef.current.value,
+      location: locationRef.current.value
+    });
+  };
+
   return (
     <div className="bg-gray-50 py-12 sm:py-16">
-      {/* Gradient Section */}
       <div className="container mx-auto px-4 text-center rounded-lg py-10 sm:py-14 bg-gradient-to-r from-teal-300 via-teal-500 to-teal-900">
-        {/* Title */}
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
           Over 10,000+ Jobs to Apply
         </h2>
 
-        {/* Subtitle */}
         <p className="text-gray-100 max-w-2xl mx-auto mb-8 text-lg sm:text-xl font-semibold">
           Your next big career move starts right here — explore the best job
           opportunities and take the first step toward your future!
@@ -30,8 +44,12 @@ const Hero = () => {
               type="text"
               placeholder="Search for jobs"
               className="text-gray-700 text-sm sm:text-base p-2 w-full outline-none"
+              ref={titleRef}
             />
-            <button className="bg-[#0066B2] text-white px-4 py-2 hover:bg-[#004C8C] transition text-base font-semibold rounded-lg">
+            <button
+              onClick={onSearch}
+              className="bg-[#0066B2] text-white px-4 py-2 hover:bg-[#004C8C] transition text-base font-semibold rounded-lg"
+            >
               Search
             </button>
           </div>
@@ -47,8 +65,12 @@ const Hero = () => {
               type="text"
               placeholder="Search for location"
               className="text-gray-700 text-sm sm:text-base p-2 w-full outline-none"
+              ref={locationRef}
             />
-            <button className="bg-[#0066B2] text-white px-4 py-2 hover:bg-[#004C8C] transition text-base font-semibold rounded-lg">
+            <button
+              onClick={onSearch}
+              className="bg-[#0066B2] text-white px-4 py-2 hover:bg-[#004C8C] transition text-base font-semibold rounded-lg"
+            >
               Search
             </button>
           </div>
