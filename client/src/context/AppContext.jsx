@@ -1,5 +1,5 @@
 import React, { createContext, useState, useEffect } from "react";
-import { manageJobsData } from "../assets/assets"; // static jobs
+import { manageJobsData } from "../assets/assets";
 
 export const AppContext = createContext();
 
@@ -7,6 +7,9 @@ export const AppContextProvider = ({ children }) => {
   const [jobs, setJobs] = useState([]);
   const [searchFilter, setSearchFilter] = useState({ title: "", location: "" });
   const [isSearched, setIsSearched] = useState(false);
+
+  // Correct spelling
+  const [showRecruiterLogin, setShowRecruiterLogin] = useState(false);
 
   const fetchJobs = async () => {
     setJobs(manageJobsData);
@@ -25,6 +28,8 @@ export const AppContextProvider = ({ children }) => {
         setSearchFilter,
         isSearched,
         setIsSearched,
+        showRecruiterLogin,
+        setShowRecruiterLogin, // correct name in provider
       }}
     >
       {children}

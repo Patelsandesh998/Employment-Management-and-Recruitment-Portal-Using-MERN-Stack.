@@ -106,8 +106,10 @@ export const JobLocations = [
 ];
 
 // ----------------- Manage Jobs Data -----------------
+
 export const manageJobsData = [
-  // 🧑‍💻 Programming
+
+  // 🧑‍💻 PROGRAMMING
   {
     _id: 1,
     company: "Microsoft",
@@ -117,10 +119,17 @@ export const manageJobsData = [
     location: "Bangalore",
     level: "Mid Level",
     applicants: 20,
-    date: 1729102298497,
-    description:
-      "Develop scalable web apps using React, Node.js, and Azure. Collaborate with teams to deliver high-performance solutions.",
+    date: Date.now(),
+    description: `Develop scalable web apps using React, Node.js, and Azure services.
+Build modular UI components and reusable frontend utilities.
+Develop secure REST APIs with authentication & authorization.
+Work with SQL/NoSQL databases like PostgreSQL or MongoDB.
+Optimize performance, handle caching, and improve load times.
+Collaborate with designers, QAs, and DevOps in agile sprints.
+Write clean, testable code and follow best practices.
+Troubleshoot production issues and maintain system stability.`
   },
+
   {
     _id: 2,
     company: "Amazon",
@@ -130,12 +139,18 @@ export const manageJobsData = [
     location: "Hyderabad",
     level: "Mid Level",
     applicants: 14,
-    date: 1729102298497,
-    description:
-      "Design RESTful APIs using Node.js and Express. Optimize performance and ensure secure integrations.",
+    date: Date.now(),
+    description: `Develop backend services using Node.js, Express, and AWS Lambda.
+Design microservices architecture with API gateway integration.
+Work with databases like DynamoDB, MySQL, and Redis for caching.
+Implement CI/CD workflows, logging, and monitoring tools.
+Ensure API security using JWT, OAuth2, and rate limiting.
+Collaborate with product owners to translate ideas into solutions.
+Write unit & integration tests for reliability.
+Debug, optimize, and maintain scalable backend systems.`
   },
 
-  // 📊 Data Science
+  // 📊 DATA SCIENCE
   {
     _id: 3,
     company: "Google",
@@ -145,10 +160,17 @@ export const manageJobsData = [
     location: "San Francisco",
     level: "Senior Level",
     applicants: 18,
-    date: 1729102298497,
-    description:
-      "Analyze large datasets using Python, TensorFlow, and SQL. Build predictive models to support business insights.",
+    date: Date.now(),
+    description: `Analyze large datasets using Python, Pandas, and SQL.
+Build ML models using TensorFlow, Scikit-Learn, and PyTorch.
+Perform feature engineering and implement automation pipelines.
+Deploy ML models on cloud platforms like Google Vertex AI.
+Build dashboards & reports using Tableau/Looker.
+Collaborate with engineering teams for data infrastructure.
+Optimize model accuracy through monitoring and retraining.
+Present insights to leadership for business improvement.`
   },
+
   {
     _id: 4,
     company: "Meta",
@@ -158,12 +180,18 @@ export const manageJobsData = [
     location: "London",
     level: "Mid Level",
     applicants: 12,
-    date: 1729102298497,
-    description:
-      "Perform data cleaning, feature engineering, and model deployment for social media analytics.",
+    date: Date.now(),
+    description: `Perform data analysis, preprocessing & feature extraction.
+Build predictive and classification models for user behavior.
+Conduct A/B testing and experiment analysis.
+Create ML pipelines with automation tools.
+Work with SQL, Python, and cloud ML platforms.
+Collaborate with product teams to improve recommendation systems.
+Prepare visualizations to explain complex insights.
+Maintain documentation and ensure reproducibility.`
   },
 
-  // 🎨 Designing
+  // 🎨 DESIGNING
   {
     _id: 5,
     company: "Adobe",
@@ -173,10 +201,17 @@ export const manageJobsData = [
     location: "Dubai",
     level: "Junior Level",
     applicants: 25,
-    date: 1729102298497,
-    description:
-      "Design wireframes and prototypes for enterprise applications. Collaborate with engineers for implementation.",
+    date: Date.now(),
+    description: `Design user-friendly interfaces using Figma and Adobe XD.
+Create wireframes, mockups, and interactive prototypes.
+Conduct UX research, personas, and usability testing.
+Ensure accessibility (WCAG) compliance and responsive layouts.
+Work with developers for design implementation.
+Prepare design guidelines and style libraries.
+Improve workflows and optimize user journeys.
+Stay updated with modern UI/UX trends.`
   },
+
   {
     _id: 6,
     company: "Accenture",
@@ -186,12 +221,18 @@ export const manageJobsData = [
     location: "Kathmandu",
     level: "Mid Level",
     applicants: 11,
-    date: 1729102298497,
-    description:
-      "Create brand visuals and marketing assets using Photoshop and Illustrator. Maintain visual consistency across media.",
+    date: Date.now(),
+    description: `Create branding materials, posters, banners & visuals.
+Work with Adobe Photoshop, Illustrator, and After Effects.
+Collaborate with marketing teams for campaign creatives.
+Develop typography, color schemes, and design elements.
+Edit videos, animations, and promotional graphics.
+Maintain brand guidelines and ensure visual consistency.
+Prepare high-quality print-ready designs.
+Deliver creative ideas within tight deadlines.`
   },
 
-  // 🌐 Networking
+  // 🌐 NETWORKING
   {
     _id: 7,
     company: "Cisco",
@@ -201,10 +242,17 @@ export const manageJobsData = [
     location: "Chennai",
     level: "Mid Level",
     applicants: 10,
-    date: 1729102298497,
-    description:
-      "Install, configure, and monitor routers and switches. Ensure network security and uptime.",
+    date: Date.now(),
+    description: `Configure routers, switches, and firewalls.
+Monitor network performance & troubleshoot connectivity issues.
+Manage VLANs, VPNs, DNS, DHCP & load balancers.
+Work with Cisco IOS, Fortinet, Palo Alto systems.
+Implement network security best practices.
+Prepare network topology diagrams & documentation.
+Support data centers and cloud network infrastructure.
+Ensure uptime, failover, and redundancy.`
   },
+
   {
     _id: 8,
     company: "Google",
@@ -214,12 +262,18 @@ export const manageJobsData = [
     location: "Mumbai",
     level: "Junior Level",
     applicants: 9,
-    date: 1729102298497,
-    description:
-      "Manage internal LAN/WAN systems and perform troubleshooting to ensure stable connectivity.",
+    date: Date.now(),
+    description: `Maintain LAN/WAN infrastructure across offices.
+Perform routine system checks and server monitoring.
+Configure firewalls, access points, and security policies.
+Troubleshoot network slowdowns and outages.
+Assist with cloud networking and VPN setups.
+Manage asset inventory and network logs.
+Collaborate with IT teams for upgrades.
+Ensure compliance with IT security standards.`
   },
 
-  // 👔 Management
+  // 👔 MANAGEMENT
   {
     _id: 9,
     company: "Walmart",
@@ -229,10 +283,17 @@ export const manageJobsData = [
     location: "Dubai",
     level: "Manager",
     applicants: 12,
-    date: 1729102298497,
-    description:
-      "Define and lead product roadmaps, manage teams, and oversee cross-functional collaboration.",
+    date: Date.now(),
+    description: `Define product vision and roadmap for tech solutions.
+Work closely with designers and engineers in agile teams.
+Gather requirements and convert them into user stories.
+Analyze competitor products and market trends.
+Collaborate with stakeholders and business teams.
+Prioritize features and manage sprint planning.
+Track KPIs and performance metrics.
+Ensure timely and successful product delivery.`
   },
+
   {
     _id: 10,
     company: "Cognizant",
@@ -242,12 +303,18 @@ export const manageJobsData = [
     location: "Bangalore",
     level: "Mid Level",
     applicants: 8,
-    date: 1729102298497,
-    description:
-      "Coordinate schedules, track deliverables, and manage communication between teams and clients.",
+    date: Date.now(),
+    description: `Coordinate project schedules, meetings, and reports.
+Assist project managers with timeline tracking.
+Monitor deliverables, risks, and dependencies.
+Communicate with clients and internal teams.
+Prepare documentation, status updates & presentations.
+Ensure deadlines are met across departments.
+Maintain project tools like JIRA or Trello.
+Support cross-functional collaboration.`
   },
 
-  // 📈 Marketing
+  // 📈 MARKETING
   {
     _id: 11,
     company: "Google",
@@ -257,10 +324,17 @@ export const manageJobsData = [
     location: "London",
     level: "Manager",
     applicants: 15,
-    date: 1729102298497,
-    description:
-      "Develop global marketing campaigns to increase brand engagement and lead generation.",
+    date: Date.now(),
+    description: `Plan and execute global digital marketing campaigns.
+Conduct market research and audience segmentation.
+Optimize ads on Google, Meta, and LinkedIn platforms.
+Collaborate with content & creative teams.
+Analyze performance metrics and reporting dashboards.
+Manage budgets, timelines, and campaign goals.
+Develop brand positioning and communication strategies.
+Drive lead generation and user engagement.`
   },
+
   {
     _id: 12,
     company: "Adobe",
@@ -270,12 +344,18 @@ export const manageJobsData = [
     location: "Kathmandu",
     level: "Junior Level",
     applicants: 9,
-    date: 1729102298497,
-    description:
-      "Plan and manage social content strategy for brand growth. Optimize for SEO and audience reach.",
+    date: Date.now(),
+    description: `Create content plans for digital and offline channels.
+Write blogs, landing pages, and social media posts.
+Optimize content for SEO and keyword ranking.
+Conduct competitor content analysis.
+Collaborate with designers for visuals and creatives.
+Use tools like SEMrush, Ahrefs & Google Analytics.
+Manage content calendars and campaigns.
+Ensure brand tone & messaging consistency.`
   },
 
-  // 🔒 Cybersecurity
+  // 🔒 CYBERSECURITY
   {
     _id: 13,
     company: "Cognizant",
@@ -285,10 +365,17 @@ export const manageJobsData = [
     location: "Mumbai",
     level: "Mid Level",
     applicants: 9,
-    date: 1729102298497,
-    description:
-      "Monitor networks for security breaches and implement defensive measures for protection.",
+    date: Date.now(),
+    description: `Monitor systems for threats and suspicious activities.
+Perform vulnerability assessments and penetration testing.
+Configure IDS/IPS and SIEM tools like Splunk.
+Develop incident response protocols and security policies.
+Handle phishing analysis and malware investigations.
+Work with firewalls, endpoint security & encryption tools.
+Generate security reports and compliance documents.
+Collaborate with IT teams to patch vulnerabilities.`
   },
+
   {
     _id: 14,
     company: "Accenture",
@@ -298,12 +385,18 @@ export const manageJobsData = [
     location: "Bangalore",
     level: "Senior Level",
     applicants: 6,
-    date: 1729102298497,
-    description:
-      "Design and deploy enterprise-grade security systems and perform regular audits.",
+    date: Date.now(),
+    description: `Design enterprise-grade security architecture.
+Manage firewalls, VPNs, identity & access control.
+Implement cloud security best practices on AWS/Azure.
+Perform threat modeling and risk assessments.
+Build automation scripts for security monitoring.
+Collaborate with DevOps to secure CI/CD pipelines.
+Investigate security incidents & breaches.
+Ensure compliance with ISO, NIST, and SOC standards.`
   },
 
-  // 🤖 AI & Machine Learning
+  // 🤖 AI & MACHINE LEARNING
   {
     _id: 15,
     company: "Microsoft",
@@ -313,10 +406,17 @@ export const manageJobsData = [
     location: "Hyderabad",
     level: "Senior Level",
     applicants: 5,
-    date: 1729102298497,
-    description:
-      "Build advanced AI models for NLP and computer vision projects using PyTorch and Azure AI.",
+    date: Date.now(),
+    description: `Research and develop cutting-edge AI models.
+Work on NLP, vision, and deep learning architectures.
+Train large models using TensorFlow/PyTorch.
+Optimize neural networks for performance & accuracy.
+Deploy AI models on Azure ML infrastructure.
+Collaborate with product teams for integration.
+Publish research papers & contribute to innovation.
+Experiment with LLMs, transformers, and generative AI.`
   },
+
   {
     _id: 16,
     company: "Amazon",
@@ -326,12 +426,18 @@ export const manageJobsData = [
     location: "Bangalore",
     level: "Senior Level",
     applicants: 14,
-    date: 1729102298497,
-    description:
-      "Develop recommendation engines and deploy ML models on AWS SageMaker for automation.",
+    date: Date.now(),
+    description: `Build ML pipelines and real-world model deployments.
+Work with AWS SageMaker for model training & hosting.
+Perform hyperparameter tuning & feature optimization.
+Collaborate with data engineers for ETL pipelines.
+Integrate ML models into production applications.
+Monitor drift, retrain models & automate workflows.
+Use Python, Pandas, NumPy & Scikit-learn daily.
+Document processes & mentor junior ML engineers.`
   },
 
-  // ☁️ Cloud Computing
+  // ☁️ CLOUD COMPUTING
   {
     _id: 17,
     company: "Samsung",
@@ -341,10 +447,18 @@ export const manageJobsData = [
     location: "Mumbai",
     level: "Senior Level",
     applicants: 6,
-    date: 1729102298497,
-    description:
-      "Design cloud-native architectures on AWS and Azure. Ensure scalability and security compliance.",
+    date: Date.now(),
+    description: `Plan and design scalable cloud architectures.
+Migrate on-prem systems to AWS/Azure/GCP.
+Implement IAM, networking, and cloud security.
+Optimize cost, performance, and infrastructure usage.
+Use Terraform/CloudFormation for IaC automation.
+Collaborate with DevOps for CI/CD and containerization.
+Monitor cloud workloads using CloudWatch and Grafana.
+Ensure high availability and disaster recovery.`,
+
   },
+
   {
     _id: 18,
     company: "HPE",
@@ -354,12 +468,18 @@ export const manageJobsData = [
     location: "Chennai",
     level: "Mid Level",
     applicants: 10,
-    date: 1729102298497,
-    description:
-      "Manage cloud resources, deploy virtual machines, and automate workflows using Terraform.",
+    date: Date.now(),
+    description: `Manage cloud resources, VMs, and containers.
+Automate workflows with Terraform and Ansible.
+Monitor cloud performance and manage alerts.
+Handle S3 storage, EC2, Kubernetes & networking.
+Deploy apps using CI/CD pipelines.
+Ensure infrastructure security and backups.
+Collaborate with developers for cloud integration.
+Prepare documentation and SOPs.`
   },
 
-  // ⛓️ Blockchain
+  // ⛓️ BLOCKCHAIN
   {
     _id: 19,
     company: "HPE",
@@ -369,10 +489,17 @@ export const manageJobsData = [
     location: "Dubai",
     level: "Senior Level",
     applicants: 4,
-    date: 1729102298497,
-    description:
-      "Develop smart contracts and decentralized applications using Solidity and Ethereum.",
+    date: Date.now(),
+    description: `Develop smart contracts using Solidity & Rust.
+Build decentralized apps (dApps) for Ethereum/Polygon.
+Work with Web3.js, Ethers.js & blockchain APIs.
+Optimize contracts for security and low gas usage.
+Conduct audits and testing on smart contracts.
+Collaborate with backend teams for on-chain integration.
+Explore DeFi, NFTs, and layer-2 scaling solutions.
+Maintain documentation and upgrade blockchain modules.`
   },
+
   {
     _id: 20,
     company: "Accenture",
@@ -382,13 +509,21 @@ export const manageJobsData = [
     location: "Kathmandu",
     level: "Mid Level",
     applicants: 7,
-    date: 1729102298497,
-    description:
-      "Work on blockchain integration with existing cloud systems and NFT-based identity solutions.",
+    date: Date.now(),
+    description: `Integrate blockchain systems with web and cloud apps.
+Work on smart contract deployment and automation.
+Use Web3.js/Ethers for blockchain communication.
+Build modern UIs for decentralized applications.
+Implement wallet authentication & transaction flows.
+Research DeFi, DAO, NFT & Web3 architecture.
+Collaborate with cross-functional engineering teams.
+Ensure security, testing & documentation quality.`
   },
+
 ];
 
 // ----------------- Applications Data -----------------
+
 export const viewApplicationsPageData = [
   { _id: 1, name: "Richard Sanford", jobTitle: "Full Stack Developer", location: "Bangalore", imgSrc: profile_img },
   { _id: 2, name: "Enrique Murphy", jobTitle: "Data Scientist", location: "San Francisco", imgSrc: profile_img },
