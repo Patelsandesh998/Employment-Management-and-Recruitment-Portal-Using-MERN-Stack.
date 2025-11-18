@@ -12,6 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@clerk/express": "^1.7.50",
     "@sentry/node": "^10.25.0",
     "bcrypt": "^6.0.0",
     "chalk": "^5.6.2",
@@ -20,7 +21,8 @@
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.19.4",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.20.0",
     "multer": "^2.0.2",
     "nodemon": "^3.1.11",
     "svix": "^1.42.0"
